@@ -1,0 +1,5 @@
+C:/Users/Magewell/Desktop/EE/vad_project/build/CMakeFiles/test.dir
+C:/Users/Magewell/Desktop/EE/vad_project/build/CMakeFiles/read.dir
+C:/Users/Magewell/Desktop/EE/vad_project/build/CMakeFiles/vad.dir
+C:/Users/Magewell/Desktop/EE/vad_project/build/CMakeFiles/edit_cache.dir
+C:/Users/Magewell/Desktop/EE/vad_project/build/CMakeFiles/rebuild_cache.dir

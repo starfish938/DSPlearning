@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/vad_project/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/vad_project/include -g -std=gnu++11 -o CMakeFiles\\test.dir\\src\\test_fft.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\vad_project\\src\\test_fft.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/vad_project/src/test_fft.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/vad_project/build/CMakeFiles/test.dir/src/test_fft.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/vad_project/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/vad_project/include -g -std=gnu++11 -o CMakeFiles\\read.dir\\src\\read_wav.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\vad_project\\src\\read_wav.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/vad_project/src/read_wav.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/vad_project/build/CMakeFiles/read.dir/src/read_wav.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/vad_project/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/vad_project/include -g -std=gnu++11 -o CMakeFiles\\vad.dir\\src\\vad_main.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\vad_project\\src\\vad_main.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/vad_project/src/vad_main.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/vad_project/build/CMakeFiles/vad.dir/src/vad_main.cpp.obj"
+}
+]
