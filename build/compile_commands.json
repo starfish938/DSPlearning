@@ -1,0 +1,728 @@
+[
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++11 -o CMakeFiles\\DSP.dir\\src\\main.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\src\\main.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/src/main.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/CMakeFiles/DSP.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila -g -std=gnu++11 -o CMakeFiles\\filter.dir\\src\\filter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\src\\filter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/src/filter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/CMakeFiles/filter.dir/src/filter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++11 -o CMakeFiles\\test.dir\\test_aquila.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\test_aquila.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/test_aquila.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/CMakeFiles/test.dir/test_aquila.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP/minimp3 -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila -g -std=gnu++11 -o CMakeFiles\\test_mp3.dir\\src\\test_mp3.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\src\\test_mp3.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/src/test_mp3.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/CMakeFiles/test_mp3.dir/src/test_mp3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\filter\\MelFilter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\filter\\MelFilter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/filter/MelFilter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/filter/MelFilter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\filter\\MelFilterBank.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\filter\\MelFilterBank.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/filter/MelFilterBank.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/filter/MelFilterBank.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\ml\\Dtw.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\ml\\Dtw.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/ml/Dtw.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/ml/Dtw.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\SignalSource.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\SignalSource.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/SignalSource.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/SignalSource.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\Frame.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\Frame.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/Frame.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/Frame.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\FramesCollection.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\FramesCollection.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/FramesCollection.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/FramesCollection.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\PlainTextFile.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\PlainTextFile.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/PlainTextFile.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/PlainTextFile.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\WaveFile.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\WaveFile.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/WaveFile.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/WaveFile.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\WaveFileHandler.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\WaveFileHandler.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/WaveFileHandler.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/WaveFileHandler.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\generator\\Generator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\generator\\Generator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/generator/Generator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/generator/Generator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\generator\\SineGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\generator\\SineGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/generator/SineGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/generator/SineGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\generator\\SquareGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\generator\\SquareGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/generator/SquareGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/generator/SquareGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\generator\\TriangleGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\generator\\TriangleGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/generator/TriangleGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/generator/TriangleGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\generator\\PinkNoiseGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\generator\\PinkNoiseGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/generator/PinkNoiseGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/generator/PinkNoiseGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\generator\\WhiteNoiseGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\generator\\WhiteNoiseGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/generator/WhiteNoiseGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/generator/WhiteNoiseGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\window\\BarlettWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\window\\BarlettWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/window/BarlettWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/window/BarlettWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\window\\BlackmanWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\window\\BlackmanWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/window/BlackmanWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/window/BlackmanWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\window\\FlattopWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\window\\FlattopWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/window/FlattopWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/window/FlattopWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\window\\GaussianWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\window\\GaussianWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/window/GaussianWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/window/GaussianWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\window\\HammingWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\window\\HammingWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/window/HammingWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/window/HammingWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\source\\window\\HannWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\source\\window\\HannWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/source/window/HannWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/source/window/HannWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\transform\\Dft.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\transform\\Dft.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/transform/Dft.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/transform/Dft.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\transform\\AquilaFft.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\transform\\AquilaFft.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/transform/AquilaFft.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/transform/AquilaFft.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\transform\\OouraFft.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\transform\\OouraFft.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/transform/OouraFft.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/transform/OouraFft.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\transform\\FftFactory.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\transform\\FftFactory.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/transform/FftFactory.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/transform/FftFactory.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\transform\\Dct.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\transform\\Dct.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/transform/Dct.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/transform/Dct.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\transform\\Mfcc.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\transform\\Mfcc.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/transform/Mfcc.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/transform/Mfcc.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\transform\\Spectrogram.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\transform\\Spectrogram.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/transform/Spectrogram.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/transform/Spectrogram.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\CMakeFiles\\Aquila.dir\\aquila\\tools\\TextPlot.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\aquila\\tools\\TextPlot.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/aquila/tools/TextPlot.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/CMakeFiles/Aquila.dir/aquila/tools/TextPlot.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\gcc.exe -g -o lib\\aquila\\lib\\CMakeFiles\\Ooura_fft.dir\\ooura\\fft4g.c.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\ooura\\fft4g.c",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/ooura/fft4g.c",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/CMakeFiles/Ooura_fft.dir/ooura/fft4g.c.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\AssertException.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\AssertException.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/AssertException.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/AssertException.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\Checks.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\Checks.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/Checks.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/Checks.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\CompositeTestReporter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\CompositeTestReporter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/CompositeTestReporter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/CompositeTestReporter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\CurrentTest.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\CurrentTest.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/CurrentTest.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/CurrentTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\DeferredTestReporter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\DeferredTestReporter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/DeferredTestReporter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/DeferredTestReporter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\DeferredTestResult.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\DeferredTestResult.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/DeferredTestResult.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/DeferredTestResult.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\MemoryOutStream.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\MemoryOutStream.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/MemoryOutStream.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/MemoryOutStream.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\ReportAssert.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\ReportAssert.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/ReportAssert.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/ReportAssert.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\Test.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\Test.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/Test.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/Test.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\TestDetails.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\TestDetails.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/TestDetails.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/TestDetails.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\TestList.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\TestList.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/TestList.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/TestList.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\TestReporter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\TestReporter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/TestReporter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/TestReporter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\TestReporterStdout.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\TestReporterStdout.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/TestReporterStdout.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/TestReporterStdout.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\TestResults.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\TestResults.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/TestResults.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/TestResults.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\TestRunner.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\TestRunner.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/TestRunner.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/TestRunner.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\TimeConstraint.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\TimeConstraint.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/TimeConstraint.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/TimeConstraint.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\XmlTestReporter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\XmlTestReporter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/XmlTestReporter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/XmlTestReporter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\UnitTest++.dir\\UnitTest++\\Win32\\TimeHelpers.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\UnitTest++\\Win32\\TimeHelpers.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/UnitTest++/Win32/TimeHelpers.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/UnitTest++.dir/UnitTest++/Win32/TimeHelpers.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\Main.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\Main.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/Main.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/Main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestAssertHandler.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestAssertHandler.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestAssertHandler.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestAssertHandler.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestCheckMacros.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestCheckMacros.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestCheckMacros.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestCheckMacros.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestChecks.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestChecks.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestChecks.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestChecks.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestCompositeTestReporter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestCompositeTestReporter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestCompositeTestReporter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestCompositeTestReporter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestCurrentTest.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestCurrentTest.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestCurrentTest.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestCurrentTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestDeferredTestReporter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestDeferredTestReporter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestDeferredTestReporter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestDeferredTestReporter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestExceptions.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestExceptions.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestExceptions.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestExceptions.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestMemoryOutStream.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestMemoryOutStream.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestMemoryOutStream.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestMemoryOutStream.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestTest.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestTest.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestTest.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestTest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestTestList.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestTestList.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestTestList.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestTestList.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestTestMacros.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestTestMacros.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestTestMacros.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestTestMacros.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestTestResults.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestTestResults.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestTestResults.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestTestResults.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestTestRunner.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestTestRunner.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestTestRunner.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestTestRunner.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestTestSuite.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestTestSuite.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestTestSuite.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestTestSuite.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestTimeConstraint.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestTimeConstraint.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestTimeConstraint.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestTimeConstraint.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestTimeConstraintMacro.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestTimeConstraintMacro.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestTimeConstraintMacro.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestTimeConstraintMacro.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestUnitTestPP.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestUnitTestPP.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestUnitTestPP.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestUnitTestPP.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -D_CRT_SECURE_NO_DEPRECATE -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/. -g -std=gnu++11 -o lib\\aquila\\lib\\unittestpp\\CMakeFiles\\TestUnitTest++.dir\\tests\\TestXmlTestReporter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\lib\\unittestpp\\tests\\TestXmlTestReporter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp/tests/TestXmlTestReporter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/CMakeFiles/TestUnitTest++.dir/tests/TestXmlTestReporter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\utility_functions\\CMakeFiles\\utility_functions.dir\\utility_functions.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\utility_functions\\utility_functions.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/utility_functions/utility_functions.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/utility_functions/CMakeFiles/utility_functions.dir/utility_functions.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\frame_iteration\\CMakeFiles\\frame_iteration.dir\\frame_iteration.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\frame_iteration\\frame_iteration.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/frame_iteration/frame_iteration.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/frame_iteration/CMakeFiles/frame_iteration.dir/frame_iteration.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\wave_info\\CMakeFiles\\wave_info.dir\\wave_info.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\wave_info\\wave_info.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/wave_info/wave_info.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/wave_info/CMakeFiles/wave_info.dir/wave_info.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\wave_iteration\\CMakeFiles\\wave_iteration.dir\\wave_iteration.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\wave_iteration\\wave_iteration.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/wave_iteration/wave_iteration.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/wave_iteration/CMakeFiles/wave_iteration.dir/wave_iteration.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\window_plot\\CMakeFiles\\window_plot.dir\\window_plot.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\window_plot\\window_plot.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/window_plot/window_plot.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/window_plot/CMakeFiles/window_plot.dir/window_plot.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\window_usage\\CMakeFiles\\window_usage.dir\\window_usage.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\window_usage\\window_usage.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/window_usage/window_usage.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/window_usage/CMakeFiles/window_usage.dir/window_usage.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\text_plot\\CMakeFiles\\text_plot.dir\\text_plot.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\text_plot\\text_plot.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/text_plot/text_plot.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/text_plot/CMakeFiles/text_plot.dir/text_plot.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\sine_generator\\CMakeFiles\\sine_generator.dir\\sine_generator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\sine_generator\\sine_generator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/sine_generator/sine_generator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/sine_generator/CMakeFiles/sine_generator.dir/sine_generator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\square_generator\\CMakeFiles\\square_generator.dir\\square_generator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\square_generator\\square_generator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/square_generator/square_generator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/square_generator/CMakeFiles/square_generator.dir/square_generator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\triangle_generator\\CMakeFiles\\triangle_generator.dir\\triangle_generator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\triangle_generator\\triangle_generator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/triangle_generator/triangle_generator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/triangle_generator/CMakeFiles/triangle_generator.dir/triangle_generator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\generators\\CMakeFiles\\generators.dir\\generators.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\generators\\generators.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/generators/generators.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/generators/CMakeFiles/generators.dir/generators.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\am_modulation\\CMakeFiles\\am_modulation.dir\\am_modulation.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\am_modulation\\am_modulation.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/am_modulation/am_modulation.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/am_modulation/CMakeFiles/am_modulation.dir/am_modulation.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\fft_comparison\\CMakeFiles\\fft_comparison.dir\\fft_comparison.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\fft_comparison\\fft_comparison.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/fft_comparison/fft_comparison.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/fft_comparison/CMakeFiles/fft_comparison.dir/fft_comparison.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\fft_simple_spectrum\\CMakeFiles\\fft_simple_spectrum.dir\\fft_simple_spectrum.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\fft_simple_spectrum\\fft_simple_spectrum.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/fft_simple_spectrum/fft_simple_spectrum.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/fft_simple_spectrum/CMakeFiles/fft_simple_spectrum.dir/fft_simple_spectrum.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\fft_filter\\CMakeFiles\\fft_filter.dir\\fft_filter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\fft_filter\\fft_filter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/fft_filter/fft_filter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/fft_filter/CMakeFiles/fft_filter.dir/fft_filter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\spectrogram\\CMakeFiles\\spectrogram.dir\\spectrogram.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\spectrogram\\spectrogram.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/spectrogram/spectrogram.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/spectrogram/CMakeFiles/spectrogram.dir/spectrogram.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\mfcc_calculation\\CMakeFiles\\mfcc_calculation.dir\\mfcc_calculation.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\mfcc_calculation\\mfcc_calculation.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/mfcc_calculation/mfcc_calculation.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/mfcc_calculation/CMakeFiles/mfcc_calculation.dir/mfcc_calculation.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\examples\\dtw_path_recovery\\CMakeFiles\\dtw_path_recovery.dir\\dtw_path_recovery.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\examples\\dtw_path_recovery\\dtw_path_recovery.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/examples/dtw_path_recovery/dtw_path_recovery.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/dtw_path_recovery/CMakeFiles/dtw_path_recovery.dir/dtw_path_recovery.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\main.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\main.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/main.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\functions.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\functions.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/functions.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/functions.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\Exceptions.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\Exceptions.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/Exceptions.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/Exceptions.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\filter\\MelFilter.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\filter\\MelFilter.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/filter/MelFilter.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/filter/MelFilter.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\filter\\MelFilterBank.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\filter\\MelFilterBank.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/filter/MelFilterBank.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/filter/MelFilterBank.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\ml\\Dtw.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\ml\\Dtw.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/ml/Dtw.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/ml/Dtw.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\Frame.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\Frame.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/Frame.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/Frame.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\FramesCollection.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\FramesCollection.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/FramesCollection.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/FramesCollection.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\PlainTextFile.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\PlainTextFile.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/PlainTextFile.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/PlainTextFile.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\RawPcmFile.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\RawPcmFile.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/RawPcmFile.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/RawPcmFile.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\SignalSource.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\SignalSource.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/SignalSource.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/SignalSource.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\WaveFile.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\WaveFile.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/WaveFile.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/WaveFile.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\generator\\SineGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\generator\\SineGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/generator/SineGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/generator/SineGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\generator\\SquareGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\generator\\SquareGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/generator/SquareGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/generator/SquareGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\generator\\TriangleGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\generator\\TriangleGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/generator/TriangleGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/generator/TriangleGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\generator\\WhiteNoiseGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\generator\\WhiteNoiseGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/generator/WhiteNoiseGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/generator/WhiteNoiseGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\generator\\PinkNoiseGenerator.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\generator\\PinkNoiseGenerator.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/generator/PinkNoiseGenerator.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/generator/PinkNoiseGenerator.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\window\\BarlettWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\window\\BarlettWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/window/BarlettWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/window/BarlettWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\window\\BlackmanWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\window\\BlackmanWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/window/BlackmanWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/window/BlackmanWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\window\\FlattopWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\window\\FlattopWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/window/FlattopWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/window/FlattopWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\window\\GaussianWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\window\\GaussianWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/window/GaussianWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/window/GaussianWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\window\\HammingWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\window\\HammingWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/window/HammingWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/window/HammingWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\window\\HannWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\window\\HannWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/window/HannWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/window/HannWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\source\\window\\RectangularWindow.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\source\\window\\RectangularWindow.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/source/window/RectangularWindow.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/source/window/RectangularWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\tools\\TextPlot.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\tools\\TextPlot.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/tools/TextPlot.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/tools/TextPlot.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\transform\\AquilaFft.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\transform\\AquilaFft.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/transform/AquilaFft.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/transform/AquilaFft.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\transform\\Dft.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\transform\\Dft.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/transform/Dft.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/transform/Dft.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\transform\\Fft.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\transform\\Fft.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/transform/Fft.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/transform/Fft.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\transform\\Mfcc.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\transform\\Mfcc.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/transform/Mfcc.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/transform/Mfcc.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\transform\\OouraFft.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\transform\\OouraFft.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/transform/OouraFft.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/transform/OouraFft.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\transform\\Dct.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\transform\\Dct.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/transform/Dct.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/transform/Dct.cpp.obj"
+},
+{
+  "directory": "C:/Users/Magewell/Desktop/EE/DSP/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/Users/Magewell/Desktop/EE/DSP -IC:/Users/Magewell/Desktop/EE/DSP/lib/aquila/lib/unittestpp -IC:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests  -std=gnu++0x -O0 -Wall -Wextra -Wcast-qual -Wcast-align -Wno-unused-parameter -Wmissing-include-dirs -Wpointer-arith -Wredundant-decls -Wshadow  -g -std=gnu++11 -o lib\\aquila\\tests\\CMakeFiles\\aquila_test.dir\\transform\\Spectrogram.cpp.obj -c C:\\Users\\Magewell\\Desktop\\EE\\DSP\\lib\\aquila\\tests\\transform\\Spectrogram.cpp",
+  "file": "C:/Users/Magewell/Desktop/EE/DSP/lib/aquila/tests/transform/Spectrogram.cpp",
+  "output": "C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/CMakeFiles/aquila_test.dir/transform/Spectrogram.cpp.obj"
+}
+]

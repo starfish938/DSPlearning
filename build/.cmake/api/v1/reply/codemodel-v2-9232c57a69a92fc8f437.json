@@ -1,0 +1,731 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						1,
+						13,
+						20,
+						21
+					]
+				},
+				{
+					"build" : "lib/aquila",
+					"childIndexes" : 
+					[
+						2,
+						4,
+						23
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-lib.aquila-Debug-9ae6fae0a5ef6d23a3b1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "lib/aquila",
+					"targetIndexes" : 
+					[
+						0,
+						9,
+						24
+					]
+				},
+				{
+					"build" : "lib/aquila/lib",
+					"childIndexes" : 
+					[
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-lib.aquila.lib-Debug-9674fa167a8b9989d7c4.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/lib",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "lib/aquila/lib/unittestpp",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-lib.aquila.lib.unittestpp-Debug-02d1e38cd073468e26be.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 2,
+					"source" : "lib/aquila/lib/unittestpp",
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						7
+					]
+				},
+				{
+					"build" : "lib/aquila/examples",
+					"childIndexes" : 
+					[
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22
+					],
+					"jsonFile" : "directory-lib.aquila.examples-Debug-81f1ac009d3033c59184.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples"
+				},
+				{
+					"build" : "lib/aquila/examples/utility_functions",
+					"jsonFile" : "directory-lib.aquila.examples.utility_functions-Debug-13e289bd2896fc50993e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/utility_functions",
+					"targetIndexes" : 
+					[
+						25
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/frame_iteration",
+					"jsonFile" : "directory-lib.aquila.examples.frame_iteration-Debug-1d2cd982f8f32a36d101.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/frame_iteration",
+					"targetIndexes" : 
+					[
+						14
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/wave_info",
+					"jsonFile" : "directory-lib.aquila.examples.wave_info-Debug-8721c7df17459dfa5c30.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/wave_info",
+					"targetIndexes" : 
+					[
+						26
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/wave_iteration",
+					"jsonFile" : "directory-lib.aquila.examples.wave_iteration-Debug-b5c2e282617e169fdb59.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/wave_iteration",
+					"targetIndexes" : 
+					[
+						27
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/window_plot",
+					"jsonFile" : "directory-lib.aquila.examples.window_plot-Debug-7f3f692ab8417c13369a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/window_plot",
+					"targetIndexes" : 
+					[
+						28
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/window_usage",
+					"jsonFile" : "directory-lib.aquila.examples.window_usage-Debug-ad6fb81d10022dba5b0a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/window_usage",
+					"targetIndexes" : 
+					[
+						29
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/text_plot",
+					"jsonFile" : "directory-lib.aquila.examples.text_plot-Debug-55ac2c030efbb29accf1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/text_plot",
+					"targetIndexes" : 
+					[
+						22
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/sine_generator",
+					"jsonFile" : "directory-lib.aquila.examples.sine_generator-Debug-80e5360b713ad6e51108.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/sine_generator",
+					"targetIndexes" : 
+					[
+						17
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/square_generator",
+					"jsonFile" : "directory-lib.aquila.examples.square_generator-Debug-1eac0e139554989d90dc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/square_generator",
+					"targetIndexes" : 
+					[
+						19
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/triangle_generator",
+					"jsonFile" : "directory-lib.aquila.examples.triangle_generator-Debug-0c24f5c54bc4b3846852.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/triangle_generator",
+					"targetIndexes" : 
+					[
+						23
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/generators",
+					"jsonFile" : "directory-lib.aquila.examples.generators-Debug-1cf9c450503e4a8f924b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/generators",
+					"targetIndexes" : 
+					[
+						15
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/am_modulation",
+					"jsonFile" : "directory-lib.aquila.examples.am_modulation-Debug-9e076e46bba902af56a8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/am_modulation",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/fft_comparison",
+					"jsonFile" : "directory-lib.aquila.examples.fft_comparison-Debug-25d229bc4aac97513e48.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/fft_comparison",
+					"targetIndexes" : 
+					[
+						10
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/fft_simple_spectrum",
+					"jsonFile" : "directory-lib.aquila.examples.fft_simple_spectrum-Debug-9a46fb1f01378aa47bf1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/fft_simple_spectrum",
+					"targetIndexes" : 
+					[
+						12
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/fft_filter",
+					"jsonFile" : "directory-lib.aquila.examples.fft_filter-Debug-4b3e6818c452edfa7740.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/fft_filter",
+					"targetIndexes" : 
+					[
+						11
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/spectrogram",
+					"jsonFile" : "directory-lib.aquila.examples.spectrogram-Debug-d609786aeebff3c3fb1c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/spectrogram",
+					"targetIndexes" : 
+					[
+						18
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/mfcc_calculation",
+					"jsonFile" : "directory-lib.aquila.examples.mfcc_calculation-Debug-4bb37f734ce138396f98.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/mfcc_calculation",
+					"targetIndexes" : 
+					[
+						16
+					]
+				},
+				{
+					"build" : "lib/aquila/examples/dtw_path_recovery",
+					"jsonFile" : "directory-lib.aquila.examples.dtw_path_recovery-Debug-b2f51808fad956e0eb1b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 4,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/examples/dtw_path_recovery",
+					"targetIndexes" : 
+					[
+						8
+					]
+				},
+				{
+					"build" : "lib/aquila/tests",
+					"jsonFile" : "directory-lib.aquila.tests-Debug-18625ec11ee9773196c3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "lib/aquila/tests",
+					"targetIndexes" : 
+					[
+						6
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "AUDIOFILTER",
+					"targetIndexes" : 
+					[
+						1,
+						13,
+						20,
+						21
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23
+					],
+					"name" : "Aquila",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						5,
+						6,
+						8,
+						9,
+						10,
+						11,
+						12,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "UnitTest++",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "Aquila::@fd3eb078f42eb2b19ead",
+					"jsonFile" : "target-Aquila-Debug-9303c4e2706139e00d87.json",
+					"name" : "Aquila",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "DSP::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-DSP-Debug-0fabd6a92838596e3f80.json",
+					"name" : "DSP",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "Ooura_fft::@2086e87181c63366567e",
+					"jsonFile" : "target-Ooura_fft-Debug-af98ca11d37da0134fe7.json",
+					"name" : "Ooura_fft",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "TestUnitTest++::@a573a9bd703ed1fdd60d",
+					"jsonFile" : "target-TestUnitTest++-Debug-9cc7df314e32b6ee9860.json",
+					"name" : "TestUnitTest++",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "UnitTest++::@a573a9bd703ed1fdd60d",
+					"jsonFile" : "target-UnitTest++-Debug-4cd8b7f18084989fec2d.json",
+					"name" : "UnitTest++",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 16,
+					"id" : "am_modulation::@8f16ca67fda53ddef9df",
+					"jsonFile" : "target-am_modulation-Debug-b182fcacf71a06836f8b.json",
+					"name" : "am_modulation",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 23,
+					"id" : "aquila_test::@7a724899d1af66486032",
+					"jsonFile" : "target-aquila_test-Debug-c10f7493f6e2e4b51118.json",
+					"name" : "aquila_test",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "check::@a573a9bd703ed1fdd60d",
+					"jsonFile" : "target-check-Debug-f2e5d04917ae280b6b13.json",
+					"name" : "check",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 22,
+					"id" : "dtw_path_recovery::@5b0afd579bd33b6bd807",
+					"jsonFile" : "target-dtw_path_recovery-Debug-08f26d674f4fef7a2cd6.json",
+					"name" : "dtw_path_recovery",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "examples::@fd3eb078f42eb2b19ead",
+					"jsonFile" : "target-examples-Debug-6fb4b5a0c29bba53611d.json",
+					"name" : "examples",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 17,
+					"id" : "fft_comparison::@7eaa8f9aa02f8cb1c575",
+					"jsonFile" : "target-fft_comparison-Debug-5c92e16204a72202b0ac.json",
+					"name" : "fft_comparison",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 19,
+					"id" : "fft_filter::@b47271984cecb2b69731",
+					"jsonFile" : "target-fft_filter-Debug-b930de75525b6398199a.json",
+					"name" : "fft_filter",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 18,
+					"id" : "fft_simple_spectrum::@a382469d01c57fd00b20",
+					"jsonFile" : "target-fft_simple_spectrum-Debug-8810bdb9e30abb8c8c56.json",
+					"name" : "fft_simple_spectrum",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "filter::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-filter-Debug-5087f56ef8b51f9d5b4c.json",
+					"name" : "filter",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "frame_iteration::@e73396d2ce790cc5eb15",
+					"jsonFile" : "target-frame_iteration-Debug-f8512f9ecbf3fc278f19.json",
+					"name" : "frame_iteration",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 15,
+					"id" : "generators::@cf63520b308e12c153c0",
+					"jsonFile" : "target-generators-Debug-c6845e900095c0607cd0.json",
+					"name" : "generators",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 21,
+					"id" : "mfcc_calculation::@6b574d9c96c2ddfc8e2b",
+					"jsonFile" : "target-mfcc_calculation-Debug-f31ae95aaac1fe3ebf7f.json",
+					"name" : "mfcc_calculation",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "sine_generator::@9bd145aaf1d89eafe71b",
+					"jsonFile" : "target-sine_generator-Debug-44af2a88e4add66a8ba8.json",
+					"name" : "sine_generator",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 20,
+					"id" : "spectrogram::@b73e966507249bb78b93",
+					"jsonFile" : "target-spectrogram-Debug-712701a5998742220f32.json",
+					"name" : "spectrogram",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 13,
+					"id" : "square_generator::@81a7346a3307e801d958",
+					"jsonFile" : "target-square_generator-Debug-e6a62dac34c3a2f2cda4.json",
+					"name" : "square_generator",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test-Debug-1c1cea4f8eaca5f03ebd.json",
+					"name" : "test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_mp3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_mp3-Debug-a53aa06caf6afe22f997.json",
+					"name" : "test_mp3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 11,
+					"id" : "text_plot::@3581d7396827355e9fa1",
+					"jsonFile" : "target-text_plot-Debug-1d54aff9ee5bd7c9e86f.json",
+					"name" : "text_plot",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 14,
+					"id" : "triangle_generator::@bc963455fc7fb6102b8f",
+					"jsonFile" : "target-triangle_generator-Debug-549c3bd72bf198a5ddaf.json",
+					"name" : "triangle_generator",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "uninstall::@fd3eb078f42eb2b19ead",
+					"jsonFile" : "target-uninstall-Debug-c7ac293c20424891ea8e.json",
+					"name" : "uninstall",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "utility_functions::@d3ba98001e91e46acfe9",
+					"jsonFile" : "target-utility_functions-Debug-222083f67cb6cf4b6a88.json",
+					"name" : "utility_functions",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "wave_info::@3627d7016cd34c802bf1",
+					"jsonFile" : "target-wave_info-Debug-5633aad8e868f7400b4b.json",
+					"name" : "wave_info",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "wave_iteration::@3647f60c553192caefee",
+					"jsonFile" : "target-wave_iteration-Debug-cf1676faf79c629f8dd7.json",
+					"name" : "wave_iteration",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "window_plot::@ce2b0151e4c782c136a4",
+					"jsonFile" : "target-window_plot-Debug-7b7710de9f7511e93325.json",
+					"name" : "window_plot",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "window_usage::@7c5c4f4de90e1287dc40",
+					"jsonFile" : "target-window_usage-Debug-1d8e3457b8a92c2861b0.json",
+					"name" : "window_usage",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Magewell/Desktop/EE/DSP/build",
+		"source" : "C:/Users/Magewell/Desktop/EE/DSP"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

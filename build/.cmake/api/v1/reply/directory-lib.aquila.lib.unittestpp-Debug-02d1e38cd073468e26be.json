@@ -1,0 +1,120 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"lib/aquila/lib/unittestpp/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 61,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 62,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 63,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"lib/aquila/lib/unittestpp/libUnitTest++.a"
+			],
+			"targetId" : "UnitTest++::@a573a9bd703ed1fdd60d",
+			"targetIndex" : 4,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"cxxModuleBmiTarget" : 
+			{
+				"id" : "UnitTest++::@a573a9bd703ed1fdd60d",
+				"index" : 4
+			},
+			"destination" : "lib",
+			"type" : "cxxModuleBmi"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "include/UnitTest++",
+			"paths" : 
+			[
+				"lib/aquila/lib/unittestpp/UnitTest++/AssertException.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/CheckMacros.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/Checks.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/CompositeTestReporter.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/Config.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/CurrentTest.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/DeferredTestReporter.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/DeferredTestResult.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/ExceptionMacros.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/ExecuteTest.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/HelperMacros.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/MemoryOutStream.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/ReportAssert.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/ReportAssertImpl.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/Test.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TestDetails.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TestList.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TestMacros.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TestReporter.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TestReporterStdout.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TestResults.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TestRunner.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TestSuite.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TimeConstraint.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/TimeHelpers.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/UnitTest++.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/UnitTestPP.h",
+				"lib/aquila/lib/unittestpp/UnitTest++/XmlTestReporter.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "include/UnitTest++/Win32",
+			"paths" : 
+			[
+				"lib/aquila/lib/unittestpp/UnitTest++/Win32/TimeHelpers.h"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "lib/aquila/lib/unittestpp",
+		"source" : "lib/aquila/lib/unittestpp"
+	}
+}

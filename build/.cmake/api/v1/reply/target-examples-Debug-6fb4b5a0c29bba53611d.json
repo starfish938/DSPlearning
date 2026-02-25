@@ -1,0 +1,481 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"add_dependencies",
+			"aquila_example"
+		],
+		"files" : 
+		[
+			"lib/aquila/CMakeLists.txt",
+			"lib/aquila/examples/CMakeLists.txt",
+			"lib/aquila/examples/utility_functions/CMakeLists.txt",
+			"lib/aquila/examples/frame_iteration/CMakeLists.txt",
+			"lib/aquila/examples/wave_info/CMakeLists.txt",
+			"lib/aquila/examples/wave_iteration/CMakeLists.txt",
+			"lib/aquila/examples/window_usage/CMakeLists.txt",
+			"lib/aquila/examples/window_plot/CMakeLists.txt",
+			"lib/aquila/examples/text_plot/CMakeLists.txt",
+			"lib/aquila/examples/sine_generator/CMakeLists.txt",
+			"lib/aquila/examples/square_generator/CMakeLists.txt",
+			"lib/aquila/examples/triangle_generator/CMakeLists.txt",
+			"lib/aquila/examples/am_modulation/CMakeLists.txt",
+			"lib/aquila/examples/generators/CMakeLists.txt",
+			"lib/aquila/examples/fft_comparison/CMakeLists.txt",
+			"lib/aquila/examples/fft_simple_spectrum/CMakeLists.txt",
+			"lib/aquila/examples/fft_filter/CMakeLists.txt",
+			"lib/aquila/examples/spectrogram/CMakeLists.txt",
+			"lib/aquila/examples/mfcc_calculation/CMakeLists.txt",
+			"lib/aquila/examples/dtw_path_recovery/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 192,
+				"parent" : 0
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 7,
+				"parent" : 2
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 3
+			},
+			{
+				"file" : 3
+			},
+			{
+				"command" : 2,
+				"file" : 3,
+				"line" : 7,
+				"parent" : 5
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 6
+			},
+			{
+				"file" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 4,
+				"line" : 7,
+				"parent" : 8
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 9
+			},
+			{
+				"file" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 5,
+				"line" : 7,
+				"parent" : 11
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 12
+			},
+			{
+				"file" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 6,
+				"line" : 7,
+				"parent" : 14
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 15
+			},
+			{
+				"file" : 7
+			},
+			{
+				"command" : 2,
+				"file" : 7,
+				"line" : 7,
+				"parent" : 17
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 18
+			},
+			{
+				"file" : 8
+			},
+			{
+				"command" : 2,
+				"file" : 8,
+				"line" : 7,
+				"parent" : 20
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 21
+			},
+			{
+				"file" : 9
+			},
+			{
+				"command" : 2,
+				"file" : 9,
+				"line" : 7,
+				"parent" : 23
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 24
+			},
+			{
+				"file" : 10
+			},
+			{
+				"command" : 2,
+				"file" : 10,
+				"line" : 7,
+				"parent" : 26
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 27
+			},
+			{
+				"file" : 11
+			},
+			{
+				"command" : 2,
+				"file" : 11,
+				"line" : 7,
+				"parent" : 29
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 30
+			},
+			{
+				"file" : 12
+			},
+			{
+				"command" : 2,
+				"file" : 12,
+				"line" : 7,
+				"parent" : 32
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 33
+			},
+			{
+				"file" : 13
+			},
+			{
+				"command" : 2,
+				"file" : 13,
+				"line" : 7,
+				"parent" : 35
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 36
+			},
+			{
+				"file" : 14
+			},
+			{
+				"command" : 2,
+				"file" : 14,
+				"line" : 7,
+				"parent" : 38
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 39
+			},
+			{
+				"file" : 15
+			},
+			{
+				"command" : 2,
+				"file" : 15,
+				"line" : 7,
+				"parent" : 41
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 42
+			},
+			{
+				"file" : 16
+			},
+			{
+				"command" : 2,
+				"file" : 16,
+				"line" : 7,
+				"parent" : 44
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 45
+			},
+			{
+				"file" : 17
+			},
+			{
+				"command" : 2,
+				"file" : 17,
+				"line" : 7,
+				"parent" : 47
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 48
+			},
+			{
+				"file" : 18
+			},
+			{
+				"command" : 2,
+				"file" : 18,
+				"line" : 7,
+				"parent" : 50
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 51
+			},
+			{
+				"file" : 19
+			},
+			{
+				"command" : 2,
+				"file" : 19,
+				"line" : 7,
+				"parent" : 53
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 13,
+				"parent" : 54
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "utility_functions::@d3ba98001e91e46acfe9"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "frame_iteration::@e73396d2ce790cc5eb15"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "wave_info::@3627d7016cd34c802bf1"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "wave_iteration::@3647f60c553192caefee"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "window_usage::@7c5c4f4de90e1287dc40"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "window_plot::@ce2b0151e4c782c136a4"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "text_plot::@3581d7396827355e9fa1"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "sine_generator::@9bd145aaf1d89eafe71b"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "square_generator::@81a7346a3307e801d958"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "triangle_generator::@bc963455fc7fb6102b8f"
+		},
+		{
+			"backtrace" : 34,
+			"id" : "am_modulation::@8f16ca67fda53ddef9df"
+		},
+		{
+			"backtrace" : 37,
+			"id" : "generators::@cf63520b308e12c153c0"
+		},
+		{
+			"backtrace" : 40,
+			"id" : "fft_comparison::@7eaa8f9aa02f8cb1c575"
+		},
+		{
+			"backtrace" : 43,
+			"id" : "fft_simple_spectrum::@a382469d01c57fd00b20"
+		},
+		{
+			"backtrace" : 46,
+			"id" : "fft_filter::@b47271984cecb2b69731"
+		},
+		{
+			"backtrace" : 49,
+			"id" : "spectrogram::@b73e966507249bb78b93"
+		},
+		{
+			"backtrace" : 52,
+			"id" : "mfcc_calculation::@6b574d9c96c2ddfc8e2b"
+		},
+		{
+			"backtrace" : 55,
+			"id" : "dtw_path_recovery::@5b0afd579bd33b6bd807"
+		}
+	],
+	"id" : "examples::@fd3eb078f42eb2b19ead",
+	"name" : "examples",
+	"orderDependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "utility_functions::@d3ba98001e91e46acfe9"
+		},
+		{
+			"backtrace" : 7,
+			"id" : "frame_iteration::@e73396d2ce790cc5eb15"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "wave_info::@3627d7016cd34c802bf1"
+		},
+		{
+			"backtrace" : 13,
+			"id" : "wave_iteration::@3647f60c553192caefee"
+		},
+		{
+			"backtrace" : 16,
+			"id" : "window_usage::@7c5c4f4de90e1287dc40"
+		},
+		{
+			"backtrace" : 19,
+			"id" : "window_plot::@ce2b0151e4c782c136a4"
+		},
+		{
+			"backtrace" : 22,
+			"id" : "text_plot::@3581d7396827355e9fa1"
+		},
+		{
+			"backtrace" : 25,
+			"id" : "sine_generator::@9bd145aaf1d89eafe71b"
+		},
+		{
+			"backtrace" : 28,
+			"id" : "square_generator::@81a7346a3307e801d958"
+		},
+		{
+			"backtrace" : 31,
+			"id" : "triangle_generator::@bc963455fc7fb6102b8f"
+		},
+		{
+			"backtrace" : 34,
+			"id" : "am_modulation::@8f16ca67fda53ddef9df"
+		},
+		{
+			"backtrace" : 37,
+			"id" : "generators::@cf63520b308e12c153c0"
+		},
+		{
+			"backtrace" : 40,
+			"id" : "fft_comparison::@7eaa8f9aa02f8cb1c575"
+		},
+		{
+			"backtrace" : 43,
+			"id" : "fft_simple_spectrum::@a382469d01c57fd00b20"
+		},
+		{
+			"backtrace" : 46,
+			"id" : "fft_filter::@b47271984cecb2b69731"
+		},
+		{
+			"backtrace" : 49,
+			"id" : "spectrogram::@b73e966507249bb78b93"
+		},
+		{
+			"backtrace" : 52,
+			"id" : "mfcc_calculation::@6b574d9c96c2ddfc8e2b"
+		},
+		{
+			"backtrace" : 55,
+			"id" : "dtw_path_recovery::@5b0afd579bd33b6bd807"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "lib/aquila",
+		"source" : "lib/aquila"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

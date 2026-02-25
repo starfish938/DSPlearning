@@ -1,0 +1,30 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Magewell/Desktop/EE/DSP/build/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/lib/unittestpp/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/utility_functions/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/frame_iteration/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/wave_info/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/wave_iteration/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/window_plot/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/window_usage/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/text_plot/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/sine_generator/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/square_generator/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/triangle_generator/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/generators/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/am_modulation/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/fft_comparison/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/fft_simple_spectrum/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/fft_filter/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/spectrogram/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/mfcc_calculation/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/examples/dtw_path_recovery/cmake_install.cmake",
+		"C:/Users/Magewell/Desktop/EE/DSP/build/lib/aquila/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
